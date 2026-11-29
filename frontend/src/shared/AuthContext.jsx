@@ -4,7 +4,7 @@ const AuthContext = createContext(null);
 
 const SESSION_KEY = 'library-auth-session';
 const TOKEN_KEY = 'library-auth-token';
-const API_BASE_URL = 'http://localhost:5000/api/auth';
+const API_BASE_URL =  'https://library-management-system-lmf2.onrender.com/api/auth';
 
 const defaultAccounts = [];
 
@@ -210,7 +210,7 @@ export const AuthProvider = ({children}) => {
       return {
         ok: false,
         error:
-          "Server connection failed. Please ensure the backend is running on http://localhost:5000",
+          "Server connection failed. Please try again later.",
       };
     }
   };
